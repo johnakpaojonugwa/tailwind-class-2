@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <script src="./tailwindcss.min.js"></script>
+    
+
+</head>
+<body>
+    <!-- Header Section -->
+    <header class="shadow-lg p-5">
+        <nav class="flex justify-between items-center bg-white xl:mx-auto xl:w-300">
+            <div class="">
+                <img src="./images/logo.svg" alt="Logo" class="w-50 items-center md:w-70">
+            </div>
+            <ul class="gap-7 hidden lg:flex items-center hover">
+                <li><a href="#">Home</a></li>
+                <li><a href="#">New</a></li>
+                <li><a href="#">Bags</a></li>
+                <li><a href="#">Backpacks</a></li>
+                <li><a href="#">Cosmetic Bags</a></li>
+                <li><a href="#">About us</a></li>
+                <li><a href="#">Contact</a></li>
+            </ul>
+            <div class="flex gap-2 ">
+                <img src="./images/hamburger.svg" alt="Hamburger_Menu" class="w-10 lg:hidden">
+                <img src="./images/cart.svg" alt="Cart" class="w-10">
+            </div>
+    </nav>
+    </header>
+    <!-- Section Banner -->
+    <section class="bg-[#f2f2f2] md:text-left text-center px-5">
+        <div class="md:bg-[url('./images/bags002.jpg')] bg-no-repeat bg-contain bg-right xl:mx-auto xl:w-300 py-25">
+            <h2 class="text-5xl font-semibold md:w-60 leading-15 mb-10">New collection</h2>
+            <p class="md:w-90 mb-10">The highest quality products, sewn in Ireland from Irish materials. Quality and durability for years.</p>
+            <button class="bg-[#038f26] hover:bg-[#038426] text-white px-7 py-3 text-xs">New collection</button>
+        </div>
+        <div class="md:hidden">
+            <img src="./images/banner_small.jpg" alt="banner" class="md:w-120 w-60 object-left mx-auto my-6">
+        </div>
+    </section>
+    <!-- Section Bags -->
+    <section class="xl:mx-auto xl:w-300 my-20 grid lg:grid-cols-4 md:grid-cols-2 gap-5 px-5">
+        <!-- Box 1 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/backpack sandra.webp" alt="Bag 1" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Backpack Sandra</h3>
+            <p>80 USD</p>
+        </div>
+        <!-- Box 2 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bp-emily.webp" alt="Bag 2" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Backpack Emily</h3>
+            <p>80 USD</p>
+        </div>
+        <!-- Box 3 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bp-natalie.webp" alt="Bag 3" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Backpack Natalie</h3>
+            <p>80 USD</p>
+        </div>
+        <!-- Box 4 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bp lily.webp" alt="Bag 4" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Backpack Lily</h3>
+            <p>80 USD</p>
+        </div>
+        <!-- Box 5 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bag sandra.webp" alt="Bag 5" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Bag Sandra</h3>
+            <p>60 USD</p>
+        </div>
+        <!-- Box 6 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bag jenny.webp" alt="Bag 6" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Bag Jenny</h3>
+            <p>60 USD</p>
+        </div>
+        <!-- Box 7 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bag catherine.webp" alt="Bag 7" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Bag Catherine</h3>
+            <p>60 USD</p>
+        </div>
+        <!-- Box 8 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/bag mary.webp" alt="Bag 8" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Bag Mary</h3>
+            <p>60 USD</p>
+        </div>
+        <!-- Box 9 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/cs emily.webp" alt="Bag 9" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Cosmetic Bag Emily</h3>
+            <p>30 USD</p>
+        </div>
+        <!-- Box 10 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/cb martha.webp" alt="Bag 10" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Cosmetic Bag Martha</h3>
+            <p>30 USD</p>
+        </div>
+        <!-- Box 11 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/cb lily.webp" alt="Bag 11" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Cosmetic Bag Lily</h3>
+            <p>30 USD</p>
+        </div>
+        <!-- Box 12 -->
+        <div class="text-center">
+            <div class="overflow-hidden">
+                <img src="./images/cb sandra.webp" alt="Bag 12" class="w-full object-cover transition-transform duration-300 hover:scale-130 cursor-pointer">
+            </div>
+            <h3 class="font-semibold text-2xl">Cosmetic Bag Sandra</h3>
+            <p>30 USD</p>
+        </div>
+
+    </section>
+    <!-- Section Bottom Banner -->
+    <section class="items-center px-5">
+        <div class="bg-[url('./images/banner2.jpg')] bg-no-repeat bg-contain md:bg-cover md:h-170 h-80 xl:mx-auto w-full xl:w-300 md:w-full md:mb-5">
+        </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="md:mt-10">
+        <div class=" md:py-10 bg-white shadow-2xl rounded-xl">
+            <!-- Top Footer -->
+            <div class="flex justify-center gap-5 mb-10 w-full ">
+                <img src="./images/facebook.jpg" alt="Facebook" class="w-5 h-5">
+                <img src="./images/instagram.jpg" alt="Instargram" class="w-5 h-5">
+                <img src="./images/tik-tok.jpg" alt="Tik-Tok" class="w-5 h-5">
+            </div>
+            <!-- Middle Footer -->
+            <div class="md:flex md:justify-center md:gap-5 hidden">
+                <a href="#" class="hover:text-[#038f26]">Shipping costs</a>
+                <a href="#" class="hover:text-[#038f26]">Privacy policy</a>
+                <a href="#" class="hover:text-[#038f26]">Terms and conditions</a>
+                <a href="#" class="hover:text-[#038f26]">Contact</a>
+            </div>
+        </div>
+        <!-- Bottom footer -->
+        <div class="text-center bg-[#f2f2f2] items-center py-5">
+            <p>Clone: A website clone created by Ojonugwa .</p>
+        </div>
+    </footer>
+
+</body>
+</html>
